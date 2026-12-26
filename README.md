@@ -3,63 +3,69 @@
 </p>
 
 <p align="center">
-  <a href="https://netriders.academy/"><b>Netriders Academy</b></a> &nbsp;·&nbsp;
-  <a href="https://shiftzero.app/"><b>ShiftZero</b></a> &nbsp;·&nbsp;
-  <a href="https://x.com/ahmedesultan"><b>X / @ahmedesultan</b></a>
+  <a href="https://netriders.academy/"><img src="assets/link-academy.svg" alt="Netriders Academy — learn cybersecurity" width="24%"></a>
+  <a href="https://shiftzero.app/"><img src="assets/link-shiftzero.svg" alt="ShiftZero — practice and simulate" width="24%"></a>
+  <a href="https://x.com/ahmedesultan"><img src="assets/link-x.svg" alt="Connect with Ahmed Sultan on X" width="24%"></a>
+  <a href="https://github.com/ahmedesultan?tab=repositories"><img src="assets/link-repos.svg" alt="Explore public repositories" width="24%"></a>
 </p>
 
-I'm a full-time cybersecurity instructor and computer science graduate with over 17 years of experience in technical training. I founded Netriders Academy to make high-quality cybersecurity education accessible in Arabic.
+## 👋 Hey, I'm Ahmed
 
-My work brings together education, hands-on security practice and technology. I believe the best way to learn cybersecurity is to understand the fundamentals, apply them in realistic scenarios and build the confidence to solve real problems independently.
+I'm a full-time cybersecurity instructor, a computer science graduate, and the founder of **Netriders Academy**. For over 17 years, I've been helping learners build the technical foundations, hands-on experience and confidence they need to work in cybersecurity.
+
+Today, I'm also building products that make learning more practical, interactive and relevant to real security roles.
+
+<p dir="rtl" align="right"><strong>أهلاً، أنا أحمد سلطان 👋</strong><br>
+مدرب أمن سيبراني ومؤسس أكاديمية نت رايدرز. أسعى لجعل تعلم الأمن السيبراني باللغة العربية أكثر سهولة وعملية، ومساعدة المتعلمين على الانتقال من فهم التقنية إلى تطبيقها في بيئة العمل.</p>
 
 <p align="center">
   <img src="assets/impact-strip.svg" width="100%" alt="17+ years in technical training · 50K+ registered academy learners · Arabic-first cybersecurity education">
 </p>
 
-## What I'm building
+## 🚀 What I'm building | مشاريعي
 
-<table>
-  <tr>
-    <td valign="top" width="50%">
-      <h3><a href="https://netriders.academy/">Netriders Academy</a></h3>
-      <p><strong>Cybersecurity education in Arabic</strong></p>
-      <p>A learning platform for aspiring and practicing cybersecurity professionals, with technical courses, certification preparation and practical learning paths.</p>
-      <p><em>الأمن السيبراني بالعربية</em></p>
-      <a href="https://netriders.academy/"><strong>Explore the academy →</strong></a>
-    </td>
-    <td valign="top" width="50%">
-      <h3><a href="https://shiftzero.app/">ShiftZero</a></h3>
-      <p><strong>Practice before your first shift</strong></p>
-      <p>A cybersecurity career simulator focused on realistic incidents, analyst workflows and hands-on decision-making across security roles.</p>
-      <p><em>Learn by doing.</em></p>
-      <a href="https://shiftzero.app/"><strong>Explore ShiftZero →</strong></a>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://netriders.academy/"><img width="49%" src="assets/project-netriders.svg" alt="Netriders Academy — Arabic-first cybersecurity training, courses, labs and learning paths"></a>
+  <a href="https://shiftzero.app/"><img width="49%" src="assets/project-shiftzero.svg" alt="ShiftZero — cybersecurity simulation, realistic incidents and analyst decision-making"></a>
+</p>
 
-## Areas of focus
+- **[Netriders Academy](https://netriders.academy/)** — Arabic cybersecurity education, certification preparation and practical learning paths.
+- **[ShiftZero](https://shiftzero.app/)** — hands-on cybersecurity career simulation. Practice realistic incidents and make decisions like a security analyst.
 
-| Cybersecurity | Technical training | Building products |
+## 🧭 How I approach learning
+
+<p align="center">
+  <img src="assets/learning-approach.svg" width="100%" alt="Understand the fundamentals, practice realistic scenarios, and build independently">
+</p>
+
+<p align="center"><em>الفهم أولًا، ثم التطبيق، ثم القدرة على حل المشكلات بشكل مستقل.</em></p>
+
+## 🛡️ Areas of focus
+
+| 🔴 Cybersecurity | 🔵 Education | 🟣 Technology |
 | :--- | :--- | :--- |
-| Security fundamentals | Certification preparation | Learning platforms |
-| Network security | Practical labs and scenarios | Cybersecurity simulators |
-| Security operations | Career development | AI-assisted learning |
-| Ethical hacking | Arabic technical content | Network automation |
+| Security fundamentals | Certification preparation | Cybersecurity simulators |
+| Network security | Arabic technical training | AI-assisted learning |
+| Security operations | Practical labs &amp; scenarios | Network automation |
+| Ethical hacking | Career development | Learning platforms |
 
-## Selected learning resources
+## 📚 Explore learning resources
 
-A selection of public repositories on my GitHub, including teaching materials and curated forks.
+Selected public repositories, including teaching materials and curated forks.
 
-| Repository | Topic |
-| :--- | :--- |
-| [DevNet Associate Course — Codes](https://github.com/ahmedesultan/DevNet-Associate-Course---Codes) | Network programmability |
-| [Ethical Hacking Labs](https://github.com/ahmedesultan/Ethical-Hacking-Labs) | Hands-on security practice |
-| [eJPTv2 Notes](https://github.com/ahmedesultan/eJPTv2-Notes) | Penetration testing study resources |
-| [Python Networking](https://github.com/ahmedesultan/python_networking) | Python for network devices and automation |
+- **[DevNet Associate Course — Codes](https://github.com/ahmedesultan/DevNet-Associate-Course---Codes)** — Network programmability
+- **[Ethical Hacking Labs](https://github.com/ahmedesultan/Ethical-Hacking-Labs)** — Hands-on security practice
+- **[eJPTv2 Notes](https://github.com/ahmedesultan/eJPTv2-Notes)** — Penetration testing study resources
+- **[Python Networking](https://github.com/ahmedesultan/python_networking)** — Network devices and automation
 
-[Browse all public repositories →](https://github.com/ahmedesultan?tab=repositories)
+<p align="center">
+  <a href="https://github.com/ahmedesultan?tab=repositories"><img src="assets/link-repos.svg" width="210" alt="Browse all repositories"></a>
+  <a href="https://x.com/ahmedesultan"><img src="assets/link-x.svg" width="210" alt="Connect with me on X"></a>
+</p>
 
 ---
 
 <p align="center"><strong>Understand the fundamentals. Practice with purpose. Keep learning.</strong></p>
-<p align="center"><a href="https://github.com/ahmedesultan#js-contribution-activity">View my GitHub activity</a> &nbsp;·&nbsp; <a href="https://x.com/ahmedesultan">Connect on X</a></p>
+<p align="center">الأمن السيبراني بالعربية</p>
+
+<p align="center"><a href="https://github.com/ahmedesultan#js-contribution-activity">View my GitHub activity ↓</a></p>
