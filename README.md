@@ -9,20 +9,20 @@
   <a href="https://github.com/ahmedesultan?tab=repositories"><img src="assets/link-repos.svg" alt="Explore public repositories" width="24%"></a>
 </p>
 
-## 👋 Hey, I'm Ahmed
+## Hey, I'm Ahmed
 
 I'm a full-time cybersecurity instructor, a computer science graduate, and the founder of **Netriders Academy**. For over 17 years, I've been helping learners build the technical foundations, hands-on experience and confidence they need to work in cybersecurity.
 
 Today, I'm also building products that make learning more practical, interactive and relevant to real security roles.
 
-<p dir="rtl" align="right"><strong>أهلاً، أنا أحمد سلطان 👋</strong><br>
+<p dir="rtl" align="right"><strong>أهلاً، أنا أحمد سلطان</strong><br>
 مدرب أمن سيبراني ومؤسس أكاديمية نت رايدرز. أسعى لجعل تعلم الأمن السيبراني باللغة العربية أكثر سهولة وعملية، ومساعدة المتعلمين على الانتقال من فهم التقنية إلى تطبيقها في بيئة العمل.</p>
 
 <p align="center">
   <img src="assets/impact-strip.svg" width="100%" alt="17+ years in technical training · 50K+ registered academy learners · Arabic-first cybersecurity education">
 </p>
 
-## 🚀 What I'm building | مشاريعي
+## What I'm building | مشاريعي
 
 <p align="center">
   <a href="https://netriders.academy/"><img width="49%" src="assets/project-netriders.svg" alt="Netriders Academy — Arabic-first cybersecurity training, courses, labs and learning paths"></a>
@@ -32,7 +32,7 @@ Today, I'm also building products that make learning more practical, interactive
 - **[Netriders Academy](https://netriders.academy/)** — Arabic cybersecurity education, certification preparation and practical learning paths.
 - **[ShiftZero](https://shiftzero.app/)** — hands-on cybersecurity career simulation. Practice realistic incidents and make decisions like a security analyst.
 
-## 🧭 How I approach learning
+## How I approach learning
 
 <p align="center">
   <img src="assets/learning-approach.svg" width="100%" alt="Understand the fundamentals, practice realistic scenarios, and build independently">
@@ -40,13 +40,13 @@ Today, I'm also building products that make learning more practical, interactive
 
 <p align="center"><em>الفهم أولًا، ثم التطبيق، ثم القدرة على حل المشكلات بشكل مستقل.</em></p>
 
-## 🛡️ Areas of focus
+## Areas of focus
 
 <p align="center">
   <img src="assets/focus-cards.svg" width="100%" alt="Security: security fundamentals, network security, security operations, ethical hacking. Education: certification preparation, Arabic technical training, hands-on labs, career development. Technology: cybersecurity simulators, AI-assisted learning, network automation and learning platforms.">
 </p>
 
-## 📚 Explore learning resources
+## Explore learning resources
 
 Selected public repositories, including teaching materials and curated forks.
 
@@ -55,10 +55,7 @@ Selected public repositories, including teaching materials and curated forks.
 - **[eJPTv2 Notes](https://github.com/ahmedesultan/eJPTv2-Notes)** — Penetration testing study resources
 - **[Python Networking](https://github.com/ahmedesultan/python_networking)** — Network devices and automation
 
-<p align="center">
-  <a href="https://github.com/ahmedesultan?tab=repositories"><img src="assets/link-repos.svg" width="210" alt="Browse all repositories"></a>
-  <a href="https://x.com/ahmedesultan"><img src="assets/link-x.svg" width="210" alt="Connect with me on X"></a>
-</p>
+[Browse all public repositories →](https://github.com/ahmedesultan?tab=repositories)
 
 ---
 
