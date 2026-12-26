@@ -35,7 +35,7 @@ Today, I'm also building products that make learning more practical, interactive
 ## How I approach learning
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/ahmedesultan/ahmedesultan/d9322269182e32464e9422f712891e07e39091e5/assets/learning-approach.svg" width="100%" alt="Understand the fundamentals, practice realistic scenarios, and build independently">
+  <img src="https://raw.githubusercontent.com/ahmedesultan/ahmedesultan/d79c463fff868dfa0038636db06e5156eccd3e9d/assets/learning-approach.svg" width="100%" alt="Understand the fundamentals, practice realistic scenarios, and build independently">
 </p>
 
 <p align="center"><em>الفهم أولًا، ثم التطبيق، ثم القدرة على حل المشكلات بشكل مستقل.</em></p>
