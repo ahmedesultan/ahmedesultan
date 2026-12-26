@@ -18,9 +18,24 @@ Today, I'm also building products that make learning more practical, interactive
 <p dir="rtl" align="right"><strong>أهلاً، أنا أحمد سلطان</strong><br>
 مدرب أمن سيبراني ومؤسس أكاديمية نت رايدرز. أسعى لجعل تعلم الأمن السيبراني باللغة العربية أكثر سهولة وعملية، ومساعدة المتعلمين على الانتقال من فهم التقنية إلى تطبيقها في بيئة العمل.</p>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/ahmedesultan/ahmedesultan/d9322269182e32464e9422f712891e07e39091e5/assets/impact-strip.svg" width="100%" alt="17+ years in technical training · 50K+ registered academy learners · Arabic-first cybersecurity education">
-</p>
+<!-- EDIT PROFILE STATS HERE: change the three values or their labels directly. -->
+<table width="100%">
+  <tr>
+    <td align="center" width="280">
+      <h2>17+</h2>
+      <strong>Years in technical training</strong>
+    </td>
+    <td align="center" width="280">
+      <h2>60K+</h2>
+      <strong>Registered academy learners</strong>
+    </td>
+    <td align="center" width="280">
+      <h2>Arabic-first</h2>
+      <strong>Cybersecurity education</strong>
+    </td>
+  </tr>
+</table>
+<!-- END PROFILE STATS -->
 
 ## What I'm building | مشاريعي
 
