@@ -1,12 +1,12 @@
 <p align="center">
-  <img src="assets/profile-banner.svg" alt="Ahmed Sultan — Cybersecurity Instructor & Technology Builder | Founder, Netriders Academy" width="100%">
+  <img src="https://raw.githubusercontent.com/ahmedesultan/ahmedesultan/d9322269182e32464e9422f712891e07e39091e5/assets/profile-banner.svg" alt="Ahmed Sultan — Cybersecurity Instructor & Technology Builder | Founder, Netriders Academy" width="100%">
 </p>
 
 <p align="center">
-  <a href="https://netriders.academy/"><img src="assets/link-academy.svg" alt="Netriders Academy — learn cybersecurity" width="24%"></a>
-  <a href="https://shiftzero.app/"><img src="assets/link-shiftzero.svg" alt="ShiftZero — practice and simulate" width="24%"></a>
-  <a href="https://x.com/ahmedesultan"><img src="assets/link-x.svg" alt="Connect with Ahmed Sultan on X" width="24%"></a>
-  <a href="https://github.com/ahmedesultan?tab=repositories"><img src="assets/link-repos.svg" alt="Explore public repositories" width="24%"></a>
+  <a href="https://netriders.academy/"><img src="https://raw.githubusercontent.com/ahmedesultan/ahmedesultan/d9322269182e32464e9422f712891e07e39091e5/assets/link-academy.svg" alt="Netriders Academy — learn cybersecurity" width="24%"></a>
+  <a href="https://shiftzero.app/"><img src="https://raw.githubusercontent.com/ahmedesultan/ahmedesultan/d9322269182e32464e9422f712891e07e39091e5/assets/link-shiftzero.svg" alt="ShiftZero — practice and simulate" width="24%"></a>
+  <a href="https://x.com/ahmedesultan"><img src="https://raw.githubusercontent.com/ahmedesultan/ahmedesultan/d9322269182e32464e9422f712891e07e39091e5/assets/link-x.svg" alt="Connect with Ahmed Sultan on X" width="24%"></a>
+  <a href="https://github.com/ahmedesultan?tab=repositories"><img src="https://raw.githubusercontent.com/ahmedesultan/ahmedesultan/d9322269182e32464e9422f712891e07e39091e5/assets/link-repos.svg" alt="Explore public repositories" width="24%"></a>
 </p>
 
 ## Hey, I'm Ahmed
@@ -19,14 +19,14 @@ Today, I'm also building products that make learning more practical, interactive
 مدرب أمن سيبراني ومؤسس أكاديمية نت رايدرز. أسعى لجعل تعلم الأمن السيبراني باللغة العربية أكثر سهولة وعملية، ومساعدة المتعلمين على الانتقال من فهم التقنية إلى تطبيقها في بيئة العمل.</p>
 
 <p align="center">
-  <img src="assets/impact-strip.svg" width="100%" alt="17+ years in technical training · 50K+ registered academy learners · Arabic-first cybersecurity education">
+  <img src="https://raw.githubusercontent.com/ahmedesultan/ahmedesultan/d9322269182e32464e9422f712891e07e39091e5/assets/impact-strip.svg" width="100%" alt="17+ years in technical training · 50K+ registered academy learners · Arabic-first cybersecurity education">
 </p>
 
 ## What I'm building | مشاريعي
 
 <p align="center">
-  <a href="https://netriders.academy/"><img width="49%" src="assets/project-netriders.svg" alt="Netriders Academy — Arabic-first cybersecurity training, courses, labs and learning paths"></a>
-  <a href="https://shiftzero.app/"><img width="49%" src="assets/project-shiftzero.svg" alt="ShiftZero — cybersecurity simulation, realistic incidents and analyst decision-making"></a>
+  <a href="https://netriders.academy/"><img width="49%" src="https://raw.githubusercontent.com/ahmedesultan/ahmedesultan/d9322269182e32464e9422f712891e07e39091e5/assets/project-netriders.svg" alt="Netriders Academy — Arabic-first cybersecurity training, courses, labs and learning paths"></a>
+  <a href="https://shiftzero.app/"><img width="49%" src="https://raw.githubusercontent.com/ahmedesultan/ahmedesultan/d9322269182e32464e9422f712891e07e39091e5/assets/project-shiftzero.svg" alt="ShiftZero — cybersecurity simulation, realistic incidents and analyst decision-making"></a>
 </p>
 
 - **[Netriders Academy](https://netriders.academy/)** — Arabic cybersecurity education, certification preparation and practical learning paths.
@@ -35,7 +35,7 @@ Today, I'm also building products that make learning more practical, interactive
 ## How I approach learning
 
 <p align="center">
-  <img src="assets/learning-approach.svg" width="100%" alt="Understand the fundamentals, practice realistic scenarios, and build independently">
+  <img src="https://raw.githubusercontent.com/ahmedesultan/ahmedesultan/d9322269182e32464e9422f712891e07e39091e5/assets/learning-approach.svg" width="100%" alt="Understand the fundamentals, practice realistic scenarios, and build independently">
 </p>
 
 <p align="center"><em>الفهم أولًا، ثم التطبيق، ثم القدرة على حل المشكلات بشكل مستقل.</em></p>
@@ -43,7 +43,7 @@ Today, I'm also building products that make learning more practical, interactive
 ## Areas of focus
 
 <p align="center">
-  <img src="assets/focus-cards.svg" width="100%" alt="Security: security fundamentals, network security, security operations, ethical hacking. Education: certification preparation, Arabic technical training, hands-on labs, career development. Technology: cybersecurity simulators, AI-assisted learning, network automation and learning platforms.">
+  <img src="https://raw.githubusercontent.com/ahmedesultan/ahmedesultan/d9322269182e32464e9422f712891e07e39091e5/assets/focus-cards.svg" width="100%" alt="Security: security fundamentals, network security, security operations, ethical hacking. Education: certification preparation, Arabic technical training, hands-on labs, career development. Technology: cybersecurity simulators, AI-assisted learning, network automation and learning platforms.">
 </p>
 
 ## Explore learning resources
