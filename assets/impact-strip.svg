@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1120" height="144" viewBox="0 0 1120 144" role="img" aria-labelledby="title">
-<title id="title">17+ years in technical training, 50K+ registered academy learners, Arabic-first cybersecurity education</title>
+<title id="title">17+ years in technical training, 60K+ registered academy learners, Arabic-first cybersecurity education</title>
 <defs><linearGradient id="card" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#272727"/><stop offset="1" stop-color="#272727"/></linearGradient></defs>
 <g font-family="Arial, Helvetica, sans-serif">
 <g transform="translate(0 1)"><rect x="1" y="1" width="357" height="140" rx="14" fill="url(#card)" stroke="#474747"/><rect x="23" y="28" width="4" height="82" rx="2" fill="#B52026"/><text x="44" y="73" font-weight="700" font-size="47" fill="#F6F7F2">17+</text><text x="44" y="106" font-size="19" fill="#F6F7F2">Years in technical training</text></g>
-<g transform="translate(381 1)"><rect x="1" y="1" width="357" height="140" rx="14" fill="url(#card)" stroke="#474747"/><rect x="23" y="28" width="4" height="82" rx="2" fill="#B52026"/><text x="44" y="73" font-weight="700" font-size="47" fill="#F6F7F2">50K+</text><text x="44" y="106" font-size="19" fill="#F6F7F2">Registered academy learners</text></g>
+<g transform="translate(381 1)"><rect x="1" y="1" width="357" height="140" rx="14" fill="url(#card)" stroke="#474747"/><rect x="23" y="28" width="4" height="82" rx="2" fill="#B52026"/><text x="44" y="73" font-weight="700" font-size="47" fill="#F6F7F2">60K+</text><text x="44" y="106" font-size="19" fill="#F6F7F2">Registered academy learners</text></g>
 <g transform="translate(762 1)"><rect x="1" y="1" width="356" height="140" rx="14" fill="url(#card)" stroke="#474747"/><rect x="23" y="28" width="4" height="82" rx="2" fill="#B52026"/><text x="44" y="73" font-weight="700" font-size="38" fill="#F6F7F2">Arabic-first</text><text x="44" y="106" font-size="19" fill="#F6F7F2">Cybersecurity education</text></g>
 </g></svg>
