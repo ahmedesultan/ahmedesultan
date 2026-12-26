@@ -12,13 +12,9 @@ I'm a full-time cybersecurity instructor and computer science graduate with over
 
 My work brings together education, hands-on security practice and technology. I believe the best way to learn cybersecurity is to understand the fundamentals, apply them in realistic scenarios and build the confidence to solve real problems independently.
 
-<table>
-  <tr>
-    <td align="center" width="33%"><h2>17+</h2><strong>Years in technical training</strong></td>
-    <td align="center" width="33%"><h2>50K+</h2><strong>Registered academy learners</strong></td>
-    <td align="center" width="34%"><h2>Arabic-first</h2><strong>Cybersecurity education</strong></td>
-  </tr>
-</table>
+<p align="center">
+  <img src="assets/impact-strip.svg" width="100%" alt="17+ years in technical training · 50K+ registered academy learners · Arabic-first cybersecurity education">
+</p>
 
 ## What I'm building
 
