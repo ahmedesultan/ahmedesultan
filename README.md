@@ -42,12 +42,9 @@ Today, I'm also building products that make learning more practical, interactive
 
 ## 🛡️ Areas of focus
 
-| 🔴 Cybersecurity | 🔵 Education | 🟣 Technology |
-| :--- | :--- | :--- |
-| Security fundamentals | Certification preparation | Cybersecurity simulators |
-| Network security | Arabic technical training | AI-assisted learning |
-| Security operations | Practical labs &amp; scenarios | Network automation |
-| Ethical hacking | Career development | Learning platforms |
+<p align="center">
+  <img src="assets/focus-cards.svg" width="100%" alt="Security: security fundamentals, network security, security operations, ethical hacking. Education: certification preparation, Arabic technical training, hands-on labs, career development. Technology: cybersecurity simulators, AI-assisted learning, network automation and learning platforms.">
+</p>
 
 ## 📚 Explore learning resources
 
